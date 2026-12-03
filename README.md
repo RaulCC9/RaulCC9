@@ -24,8 +24,8 @@ Aqui no GitHub registro minha evolução técnica, projetos da faculdade, estudo
 ---
 
 ## 📂 Projetos em destaque
-* **Cofre Seguro** — O Cofre Seguro é um projeto de armazenamento e verificação de senhas com o uso de um agente de IA. | [Repositório](link)
-* **Praça em Prosa** — O Praça em Prosa é um projeto que tem como objetivo aumentar as conversas entre idosos nas praças com o conto de histórias que incentivam a conversa. | [Repositório](link)
+* **Cofre Seguro** — O Cofre Seguro é um projeto de armazenamento e verificação de senhas com o uso de um agente de IA. | [Repositório](https://github.com/GabrielCaladow/CofreSeguro)
+* **Praça em Prosa** — O Praça em Prosa é um projeto que tem como objetivo aumentar as conversas entre idosos nas praças com o conto de histórias que incentivam a conversa. | [Repositório](https://github.com/Xertu0087/praca-em-prosa)
 
 ---
 
