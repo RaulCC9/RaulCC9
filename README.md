@@ -1,4 +1,4 @@
-# Olá, eu sou [Seu Nome]! 👋
+# Olá, eu sou Raul Santana! 👋
 
 Graduando em **Ciências da Computação** na **CESAR School**, apaixonado por tecnologia, lógica e construção de soluções de software com foco em aprendizado prático e resolução de problemas reais.
 
@@ -10,7 +10,7 @@ Aqui no GitHub registro minha evolução técnica, projetos da faculdade, estudo
 * 🎓 Estudante de Ciências da Computação na **CESAR School**
 * 🚀 Em busca de oportunidades de estágio e projetos colaborativos na área de tecnologia
 * 💡 Curioso por novas ferramentas, boas práticas de código e lógica de programação
-* 🌱 Atualmente aprofundando conhecimentos em: `[ex: Lógica, Estruturas de Dados, Python, JavaScript, HTML/CSS]`
+* 🌱 Atualmente aprofundando conhecimentos em: Python, JavaScript e HTML/CSS
 
 ---
 
@@ -23,7 +23,7 @@ Aqui no GitHub registro minha evolução técnica, projetos da faculdade, estudo
 ---
 
 ## 📂 Projetos em destaque
-* **[Nome do Projeto 1]** — `[Breve descrição do que faz e tecnologias usadas]` | [Repositório]([link])
+* **[Cofre Seguro]** — `[Breve descrição do que faz e tecnologias usadas]` | [Repositório]([link])
 * **[Nome do Projeto 2]** — `[Breve descrição do que faz e tecnologias usadas]` | [Repositório]([link])
 * **[Nome do Projeto 3]** — `[Breve descrição do que faz e tecnologias usadas]` | [Repositório]([link])
 
