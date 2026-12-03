@@ -31,5 +31,5 @@ Aqui no GitHub registro minha evolução técnica, projetos da faculdade, estudo
 
 ## 📫 Vamos conversar?
 * 💼 **LinkedIn:** [Raul Santana Bezerra](https://www.linkedin.com/in/raul-santana-bezerra/)
-* 🌐 **Portfólio:** [Link do seu portfólio](https://portfolioraul-seven.vercel.app)
+* 🌐 **Portfólio:** [Link do meu portfólio](https://portfolioraul-seven.vercel.app)
 * 📧 **E-mail:** [raulsbezerra@gmail.com](mailto:raulsbezerra@gmail.com)
