@@ -18,18 +18,17 @@ Aqui no GitHub registro minha evolução técnica, projetos da faculdade, estudo
 
 * **Linguagens:** Python, JavaScript
 * **Web:** HTML5, CSS3
+* **Hardware / Prototipagem:** Arduino
 * **Ferramentas:** Git, GitHub, VS Code
-
 ---
 
 ## 📂 Projetos em destaque
-* **[Cofre Seguro]** — `[Breve descrição do que faz e tecnologias usadas]` | [Repositório]([link])
-* **[Nome do Projeto 2]** — `[Breve descrição do que faz e tecnologias usadas]` | [Repositório]([link])
-* **[Nome do Projeto 3]** — `[Breve descrição do que faz e tecnologias usadas]` | [Repositório]([link])
+* **[Cofre Seguro]** — `[O cofre seguro é um projeto de armazenamento e verificação de senhas com o uso de um agente de IA]` | [Repositório]([link])
+* **[Praça em Prosa]** — `[O Praça em Prosa é um projeto que tem como objetivo aumentar as conversas entre idosos nas praças com o conto de historias que incentivam a conversa]` | [Repositório]([link])
 
 ---
 
 ## 📫 Vamos conversar?
-* 💼 **LinkedIn:** [Seu Perfil no LinkedIn]([link-do-linkedin])
+* 💼 **LinkedIn:** [Raul Santana Bezerra]([https://www.linkedin.com/in/raul-santana-bezerra/])
 * 🌐 **Portfólio:** [Link do seu portfólio]([link-do-portfolio])
-* 📧 **E-mail:** [seu.email@exemplo.com]
+* 📧 **E-mail:** [raulsbezerra@gmail.com]
