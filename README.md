@@ -1,48 +1,35 @@
-<h2 align="center">Hi there, I'm <a href="https://www.linkedin.com/in/raul-santana-bezerra/" target="_blank" rel="noopener noreferrer"></a>Raul Santana<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="30" /></h2>
+# Olá, eu sou [Seu Nome]! 👋
 
-<div align="center">
-  <h2>Aspiring AI Engineer</h2>
-  <p>
-   🚀 <strong>Computer Science</strong> undergrad at <a href="https://www.cesar.school/">CESAR School</a>, in Recife, Brazil
-  </p>
-</div>
+Graduando em **Ciências da Computação** na **CESAR School**, apaixonado por tecnologia, lógica e construção de soluções de software com foco em aprendizado prático e resolução de problemas reais.
 
-<div align="center">
-  <p>🌱 I build freelance projects in <strong>automation, AI applications and web development</strong></p>
-  <p>💬 Ask me about <strong>Python, Web, automation... or see my projects <a href="https://gabrielcalado.com/">here</a></strong></p>
-</div>
+Aqui no GitHub registro minha evolução técnica, projetos da faculdade, estudos e experimentos em desenvolvimento e computação.
 
-<div align="center">
-  <a href="https://mail.google.com/mail/?view=cm&to=raulsbezerra@gmail.com.com&su=Contato%20pelo%20GitHub" target="_blank">
-    <img alt="Gmail" title="Send me an e-mail" src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://https://www.linkedin.com/in/raul-santana-bezerra//">
-    <img alt="LinkedIn" title="Connect on LinkedIn" src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logoColor=white"/>
-  </a>
-</div>
+---
 
-<hr/>
+## 💻 Sobre mim
+* 🎓 Estudante de Ciências da Computação na **CESAR School**
+* 🚀 Em busca de oportunidades de estágio e projetos colaborativos na área de tecnologia
+* 💡 Curioso por novas ferramentas, boas práticas de código e lógica de programação
+* 🌱 Atualmente aprofundando conhecimentos em: `[ex: Lógica, Estruturas de Dados, Python, JavaScript, HTML/CSS]`
 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
+---
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,js,ts,html" /><br>
-  <img src="https://skillicons.dev/icons?i=css,react,supabase,git" />
-</div>
+## 🛠️ Tecnologias & Ferramentas
 
-<hr/>
+* **Linguagens:** Python, JavaScript
+* **Web:** HTML5, CSS3
+* **Ferramentas:** Git, GitHub, VS Code
 
-<h2 align="center">⚡ Stats ⚡</h2>
+---
 
-<div align="center">
-  <img width=390 src="https://streak-stats.demolab.com/?user=RaulCC9&theme=react&border_radius=10" alt="streak stats"/>
-  <img width=390 src="https://github-readme-stats.vercel.app/api?username=RaulCC9&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <br/>
-  <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielCaladow&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5" alt="top langs" />
-</div>
+## 📂 Projetos em destaque
+* **[Nome do Projeto 1]** — `[Breve descrição do que faz e tecnologias usadas]` | [Repositório]([link])
+* **[Nome do Projeto 2]** — `[Breve descrição do que faz e tecnologias usadas]` | [Repositório]([link])
+* **[Nome do Projeto 3]** — `[Breve descrição do que faz e tecnologias usadas]` | [Repositório]([link])
 
-<hr/>
+---
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thanks+for+visiting!+✌️;+Shoot+me+a+message+on+LinkedIn!;I'm+always+down+to+collab+:)">
-</h3>
+## 📫 Vamos conversar?
+* 💼 **LinkedIn:** [Seu Perfil no LinkedIn]([link-do-linkedin])
+* 🌐 **Portfólio:** [Link do seu portfólio]([link-do-portfolio])
+* 📧 **E-mail:** [seu.email@exemplo.com]
